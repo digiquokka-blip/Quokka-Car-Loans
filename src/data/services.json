@@ -1,0 +1,1253 @@
+[
+  {
+    "slug": "new-car-loans",
+    "navTitle": "New Car Loans",
+    "navIcon": "directions_car",
+    "navDesc": "Dealer purchases, EVs & pre-approval",
+    "badge": "New Car Finance • West Perth & WA",
+    "title": "New Car Loans",
+    "heroLead": "Secured finance for brand-new cars, SUVs, EVs, and hybrids purchased from Western Australian dealerships—with pre-approval options before you negotiate.",
+    "heroMascot": {
+      "url": "https://lh3.googleusercontent.com/aida/ALJJyrAs5FhBye6GCslZSYaySp5Vqm7yNXEKo5VcwCRjZriG-NHSUFWGjlOru1kASl3ASJsHXAaINluM820FEKt_AK2jE0KYde0XVVXry5PzGNXlck4DsdqjmRxX1TIBjlvj1FR_U0nN2Xllk5Q6UfJfA_v7vey8wO4bepAlyUT4sw6hkSJVJ62xdA0y5YHUmcEDI6Up8VTl5D6zpKQBzQAk5-2xehbx0thWRhmDaPJeycSRxMP1rZh8wM9X_WnH",
+      "alt": "Quokka Car Loans mascot leaning on a new car"
+    },
+    "whatTitle": "What is a New Car Loan?",
+    "whatParagraphs": [
+      "A New Car Loan is a secured vehicle loan used to purchase a brand-new car, SUV, electric vehicle (EV), or hybrid directly from a licensed dealership. Because the vehicle itself acts as security for the loan, lenders can often structure clear fixed repayments over your chosen term.",
+      "You can also apply for pre-approval before visiting Perth or regional WA dealerships so you know your budget in advance, including optional EV and hybrid finance pathways."
+    ],
+    "whatImage": null,
+    "keyFeaturesTitle": "Key features at a glance",
+    "keyFeatures": [
+      "Secured against your brand-new dealership vehicle",
+      "Pre-approval options before you sign a contract",
+      "Electric (EV) and hybrid vehicle finance options",
+      "Optional balloon (residual) payment structures"
+    ],
+    "whoTitle": "Who it suits",
+    "whoCards": [
+      {
+        "icon": "storefront",
+        "title": "Dealership buyers",
+        "body": "Drivers ordering a brand-new or demonstrator car from a licensed WA dealer who want to compare finance outside the showroom."
+      },
+      {
+        "icon": "electric_car",
+        "title": "EV & hybrid adopters",
+        "body": "Buyers switching to an electric or hybrid model who want to explore lenders with dedicated low-emission vehicle options."
+      },
+      {
+        "icon": "verified",
+        "title": "Pre-approval planners",
+        "body": "Shoppers who want clarity on borrowing capacity and repayment structure before negotiating a drive-away price."
+      }
+    ],
+    "benefitsTitle": "Benefits",
+    "benefits": [
+      "Secured loan structure using the new vehicle as security",
+      "Choice of loan terms and optional balloon payment",
+      "Pre-approval helps you negotiate with confidence at the dealer",
+      "EV and hybrid options available across selected lenders"
+    ],
+    "considerTitle": "Things to consider",
+    "considerations": [
+      "Comprehensive car insurance is typically required for secured loans",
+      "Choosing a balloon payment leaves a lump sum due at the end of the term",
+      "Establishment, monthly, or early payout fees depend on the lender",
+      "All applications are subject to lender assessment and approval criteria"
+    ],
+    "eligTitle": "Eligibility checklist",
+    "eligibility": [
+      "Aged 18 years or over",
+      "Australian citizen, permanent resident, or eligible visa holder",
+      "Regular verifiable income (PAYG, FIFO, casual, or self-employed)",
+      "Purchasing an eligible new or demonstrator vehicle from a dealer"
+    ],
+    "docsTitle": "Documents needed",
+    "documents": [
+      "Current Australian driver licence (or acceptable photo ID)",
+      "Recent payslips, or tax returns and BAS if self-employed",
+      "Overview of living expenses and existing financial commitments",
+      "Dealer tax invoice or vehicle quote (once you have chosen the car)"
+    ],
+    "stepsTitle": "How it works",
+    "steps": [
+      {
+        "label": "Step 1",
+        "title": "Enquire",
+        "body": "Share your vehicle plans and budget, with or without a specific dealer quote yet."
+      },
+      {
+        "label": "Step 2",
+        "title": "Compare",
+        "body": "Review eligible lender options, terms, and EV/hybrid features in plain English."
+      },
+      {
+        "label": "Step 3",
+        "title": "Approve",
+        "body": "We submit your documents for formal assessment or pre-approval."
+      },
+      {
+        "label": "Step 4",
+        "title": "Drive",
+        "body": "We coordinate settlement directly with the dealership so you can collect the keys."
+      }
+    ],
+    "guideTitle": "Dealer & EV finance guide",
+    "guideSubtitle": "Key things to know before you sign a contract of sale at a WA dealership.",
+    "guideCards": [
+      {
+        "icon": "verified",
+        "title": "Pre-approval before visiting",
+        "body": "Having conditional pre-approval lets you negotiate on drive-away price with confidence rather than relying on in-house dealer finance."
+      },
+      {
+        "icon": "electric_car",
+        "title": "EV & hybrid options",
+        "body": "Some lenders offer dedicated green or low-emission vehicle criteria for eligible battery-electric and hybrid models."
+      },
+      {
+        "icon": "receipt_long",
+        "title": "Drive-away inclusions",
+        "body": "Stamp duty, WA registration, dealer delivery, and factory-fitted accessories can often be bundled into one loan structure."
+      }
+    ],
+    "faqTitle": "New car loan FAQs",
+    "faqs": [
+      {
+        "q": "Should I get pre-approval before visiting a dealership?",
+        "a": "Pre-approval can help you understand your borrowing range before negotiating a drive-away price with a WA dealer."
+      },
+      {
+        "q": "Can I finance an electric vehicle (EV) or hybrid?",
+        "a": "Yes, we can compare lender options for brand-new battery electric, plug-in hybrid, and standard hybrid vehicles."
+      },
+      {
+        "q": "Can I include dealer accessories or on-road costs?",
+        "a": "Many lenders allow drive-away pricing—including stamp duty, registration, and factory accessories—subject to valuation and criteria."
+      },
+      {
+        "q": "Do I need a deposit for a new car loan?",
+        "a": "Many applicants apply with zero deposit, while others use a cash deposit or trade-in to reduce the amount borrowed. Whether a deposit is helpful or required depends on your overall profile, the vehicle, and lender criteria."
+      }
+    ],
+    "related": [
+      {
+        "slug": "used-car-loans",
+        "title": "Used Car Loans",
+        "body": "Finance for pre-owned cars, SUVs, and utes from WA dealers."
+      },
+      {
+        "slug": "private-sale-loans",
+        "title": "Private Sale Loans",
+        "body": "Guided PPSR checks and direct seller settlement for private buys."
+      },
+      {
+        "slug": "refinancing",
+        "title": "Car Loan Refinancing",
+        "body": "Review your current car loan structure, payout figure, and term."
+      }
+    ],
+    "ctaTitle": "Ready to compare new car loan options?",
+    "ctaBody": "Speak with our West Perth team or request an obligation-free quote today.",
+    "ctaMascot": {
+      "url": "https://lh3.googleusercontent.com/aida/ALJJyrB0JBj2pjvMNeq4kBznXSB5PQ7qk_LPitArmYC9CDgwi8K82b7AH3mGRjvj7bcX8dUEAPE_RUPQ7j3XaVsArNvGv59nm06k6vzEAJ8xKk9plcsjWXmp9gjJW69XPiwIIiCc2_ZwbaAT5dyN5uFwsJWkcoHWOBZOhJoAt5q5nb421e9g2QQIAHp0-Eq97OYNONvNTW-22KNKj9Uz0uHhO2FF3xRnakehQHwvrAkz1mGUyKEWl8BBr9iFz3op",
+      "alt": "Quokka Car Loans mascot holding a car key"
+    }
+  },
+  {
+    "slug": "used-car-loans",
+    "navTitle": "Used Car Loans",
+    "navIcon": "time_to_leave",
+    "navDesc": "Pre-owned cars & PPSR history checks",
+    "badge": "Pre-Owned Vehicle Finance • WA",
+    "title": "Used Car Loans",
+    "heroLead": "Practical finance for quality pre-owned cars, 4WDs, and utes across Western Australia—including support with vehicle history and PPSR checks.",
+    "heroMascot": {
+      "url": "https://lh3.googleusercontent.com/aida/ALJJyrDms3iZuYQzPnYX6U9-VwgxtixmlwaogbdGrMCH9iOvZtqn3JLPob1r9n0sOSaWR0CAnzpFWCDJoChBzklcBAE8ldkkIcFwVabi-oFbn21n96WsirI8DQMzpXiWNS3_-D8H9-SagsQm0ZvFrCw9K9EjMnbsGXLRClDOWfnq7z6JbGCnRXiJNIPfV2wW3xQ8dY8EtwOHCOy46E7cqUQLil-XBRwEmRuL-t2ItLJj-XBQ14IiWB9-izGl-wKc",
+      "alt": "Quokka Car Loans mascot driving a car"
+    },
+    "whatTitle": "What is a Used Car Loan?",
+    "whatParagraphs": [
+      "A Used Car Loan helps you finance a pre-owned car, SUV, 4WD, or ute from a licensed WA dealership. Depending on the vehicle's age and value, the loan may be structured as a secured car loan or, for older vehicles, an unsecured personal loan.",
+      "We also help you verify the vehicle's background through Personal Property Securities Register (PPSR) and history checks so there are no hidden surprises before settlement."
+    ],
+    "whatImage": null,
+    "keyFeaturesTitle": "Key features at a glance",
+    "keyFeatures": [
+      "Vehicle age limits: typically checked against age limits at the end of the loan term",
+      "PPSR & vehicle history checks included in guidance",
+      "Secured and unsecured pathways depending on car age",
+      "Pre-approval options before you visit used car yards"
+    ],
+    "whoTitle": "Who it suits",
+    "whoCards": [
+      {
+        "icon": "directions_car",
+        "title": "Value-focused buyers",
+        "body": "Drivers looking for a near-new or certified pre-owned vehicle that has already absorbed initial depreciation."
+      },
+      {
+        "icon": "terrain",
+        "title": "4WD & ute shoppers",
+        "body": "Western Australians shopping for a reliable used 4WD, dual-cab ute, or family wagon."
+      },
+      {
+        "icon": "fact_check",
+        "title": "First-car buyers",
+        "body": "Applicants wanting clear guidance on vehicle checks, insurance, and manageable repayments."
+      }
+    ],
+    "benefitsTitle": "Benefits",
+    "benefits": [
+      "Access to lenders that finance a wide range of pre-owned models",
+      "Guidance on PPSR and vehicle history checks before purchase",
+      "Flexible loan terms tailored to your budget",
+      "Direct settlement with licensed WA used car dealers"
+    ],
+    "considerTitle": "Things to consider",
+    "considerations": [
+      "Vehicle age limits apply: Meets the lender’s maximum vehicle age limit at the end of the loan term",
+      "PPSR checks confirm there is no existing finance owing or write-off history",
+      "Older vehicles may require an unsecured structure or shorter term",
+      "All applications are subject to lender assessment and approval criteria"
+    ],
+    "eligTitle": "Eligibility checklist",
+    "eligibility": [
+      "Aged 18 years or over",
+      "Australian citizen, permanent resident, or eligible visa holder",
+      "Regular verifiable income",
+      "Vehicle meets lender age, odometer, and PPSR requirements"
+    ],
+    "docsTitle": "Documents needed",
+    "documents": [
+      "Australian driver licence",
+      "Recent payslips, or tax returns and BAS if self-employed",
+      "Living expenses and existing commitments summary",
+      "Vehicle VIN/rego and dealer contract of sale"
+    ],
+    "stepsTitle": "How it works",
+    "steps": [
+      {
+        "label": "Step 1",
+        "title": "Enquire",
+        "body": "Tell us your budget and the type of used car you are looking for."
+      },
+      {
+        "label": "Step 2",
+        "title": "Compare & Check",
+        "body": "We compare eligible loans and run PPSR & vehicle history checks."
+      },
+      {
+        "label": "Step 3",
+        "title": "Approve",
+        "body": "We lodge your application with supporting documents for assessment."
+      },
+      {
+        "label": "Step 4",
+        "title": "Drive",
+        "body": "Once settled with the dealer, pick up your pre-owned car."
+      }
+    ],
+    "guideTitle": "Before you buy a used car in WA",
+    "guideSubtitle": "Three quick checks we help you review before a lender settles on a pre-owned vehicle.",
+    "guideCards": [
+      {
+        "icon": "manage_search",
+        "title": "PPSR & encumbrance check",
+        "body": "Confirms whether the vehicle has money owing to another financier, or any stolen or written-off history on the register."
+      },
+      {
+        "icon": "calendar_month",
+        "title": "Vehicle age & kilometres",
+        "body": "Most lenders consider the vehicle’s age at the end of the loan term as well as odometer readings. Newer vehicles with lower kilometres typically qualify for secured terms, while older vehicles may be assessed under shorter terms or unsecured options."
+      },
+      {
+        "icon": "build_circle",
+        "title": "Licensed dealer vs. private",
+        "body": "Licensed WA dealers provide statutory warranty protections on eligible vehicles, while private buys require extra verification."
+      }
+    ],
+    "faqTitle": "Used car loan FAQs",
+    "faqs": [
+      {
+        "q": "How old can a used car be?",
+        "a": "Each lender sets maximum vehicle age limits at both the start and end of the loan term. If a private-sale vehicle sits outside a lender’s secured age threshold, an unsecured personal loan or shorter term may be considered."
+      },
+      {
+        "q": "What is a PPSR check and why does it matter?",
+        "a": "A PPSR check confirms whether a used car has existing finance owing on it, or has been recorded as stolen or written off."
+      },
+      {
+        "q": "Can I finance a used car from a private seller instead?",
+        "a": "Yes—our Private Sale Loans cover private purchases in WA with extra verification and direct seller payout."
+      },
+      {
+        "q": "Are balloon payments available on used cars?",
+        "a": "Balloon options are available on eligible newer used vehicles, depending on the lender and vehicle age."
+      }
+    ],
+    "related": [
+      {
+        "slug": "new-car-loans",
+        "title": "New Car Loans",
+        "body": "Secured dealer finance for brand-new cars, EVs, and hybrids."
+      },
+      {
+        "slug": "private-sale-loans",
+        "title": "Private Sale Loans",
+        "body": "Guided PPSR checks and direct seller settlement for private buys."
+      },
+      {
+        "slug": "refinancing",
+        "title": "Car Loan Refinancing",
+        "body": "Review your current car loan structure, payout figure, and term."
+      }
+    ],
+    "ctaTitle": "Looking at a pre-owned car in WA?",
+    "ctaBody": "Chat with our West Perth team about finance options and vehicle history checks.",
+    "ctaMascot": {
+      "url": "https://lh3.googleusercontent.com/aida/ALJJyrB0JBj2pjvMNeq4kBznXSB5PQ7qk_LPitArmYC9CDgwi8K82b7AH3mGRjvj7bcX8dUEAPE_RUPQ7j3XaVsArNvGv59nm06k6vzEAJ8xKk9plcsjWXmp9gjJW69XPiwIIiCc2_ZwbaAT5dyN5uFwsJWkcoHWOBZOhJoAt5q5nb421e9g2QQIAHp0-Eq97OYNONvNTW-22KNKj9Uz0uHhO2FF3xRnakehQHwvrAkz1mGUyKEWl8BBr9iFz3op",
+      "alt": "Quokka Car Loans mascot holding a car key"
+    }
+  },
+  {
+    "slug": "private-sale-loans",
+    "navTitle": "Private Sale Loans",
+    "navIcon": "handshake",
+    "navDesc": "Buy safely from a private seller",
+    "badge": "Private Seller Finance • WA",
+    "title": "Private Sale Loans",
+    "heroLead": "Buying a car from a private seller in Western Australia? We handle PPSR checks, seller verification, and direct payout so settlement is straightforward.",
+    "heroMascot": {
+      "url": "https://lh3.googleusercontent.com/aida/ALJJyrCJ0a4ZA40qKz5ASNvOwTa-fTLlSku9KzQh18rZQotudvthDh6dURqFpb55LV0H_uZga3DiLxam60kEiW8cP7dbzBlHcwvGxEgm2ErbMvFI_zf2VaMg6kfZtaprslFzFvnPgcSB3sQ70AxN4wmMVGrJE0NMyRKJikkYgE19aCubh627PCXeXc-KOKRiaDl59FnhtXRIiwQJARciIAuwXVzPOKYqNw9gOTTOhk6lWebU4Vb4cqf2zeTjhTo",
+      "alt": "Quokka Car Loans mascot holding a checklist"
+    },
+    "whatTitle": "What is a Private Sale Loan?",
+    "whatParagraphs": [
+      "A Private Sale Loan lets you finance a vehicle bought directly from an individual seller rather than a dealership. Because private sales do not come with dealer statutory warranties or paperwork, lenders require extra verification steps before releasing funds.",
+      "Our West Perth team guides both you and the seller through the PPSR check, identity verification, vehicle inspection, and paying the seller (or clearing their existing finance) at settlement."
+    ],
+    "whatImage": null,
+    "keyFeaturesTitle": "Key features at a glance",
+    "keyFeatures": [
+      "PPSR check to confirm clear title before money changes hands",
+      "Direct payout to the seller or their current lender",
+      "Guidance on WA transfer papers and vehicle inspections",
+      "Pre-approval available while you shop private listings"
+    ],
+    "whoTitle": "Who it suits",
+    "whoCards": [
+      {
+        "icon": "handshake",
+        "title": "Private listing buyers",
+        "body": "Shoppers who have found a well-maintained car from a private owner and want safe settlement support."
+      },
+      {
+        "icon": "family_restroom",
+        "title": "Family or friend purchases",
+        "body": "Buyers purchasing a vehicle from a known owner who still want formal finance and clear paperwork."
+      },
+      {
+        "icon": "shield",
+        "title": "Safety-conscious buyers",
+        "body": "Anyone who wants PPSR checks and lender-verified seller payout rather than transferring cash directly."
+      }
+    ],
+    "benefitsTitle": "Benefits",
+    "benefits": [
+      "Wider vehicle choice across private WA sellers",
+      "PPSR check helps protect you from encumbered or written-off cars",
+      "Lender pays the seller directly (and clears any existing loan)",
+      "Dedicated West Perth support coordinating with the seller"
+    ],
+    "considerTitle": "Things to consider",
+    "considerations": [
+      "Private sellers do not provide a statutory dealer warranty in WA",
+      "An independent mechanical inspection or lender valuation may be required",
+      "The seller must provide ID, registration papers, and bank details",
+      "All applications are subject to lender assessment and approval criteria"
+    ],
+    "eligTitle": "Eligibility checklist",
+    "eligibility": [
+      "Aged 18 years or over",
+      "Australian citizen, permanent resident, or eligible visa holder",
+      "Regular verifiable income",
+      "Vehicle passes PPSR, inspection, and lender age guidelines"
+    ],
+    "docsTitle": "Documents needed",
+    "documents": [
+      "Your Australian driver licence and recent payslips / financials",
+      "Seller's photo ID and WA vehicle registration papers",
+      "Signed private sale receipt / agreement and seller bank details",
+      "Payout letter from seller's financier (if money is still owing)"
+    ],
+    "stepsTitle": "How it works",
+    "steps": [
+      {
+        "label": "Step 1",
+        "title": "Enquire",
+        "body": "Share your budget or the private car listing you have found."
+      },
+      {
+        "label": "Step 2",
+        "title": "PPSR & Verify",
+        "body": "We run a PPSR check, verify seller ownership, and organise inspections."
+      },
+      {
+        "label": "Step 3",
+        "title": "Approve",
+        "body": "Lender assesses your application and prepares settlement documents."
+      },
+      {
+        "label": "Step 4",
+        "title": "Pay Seller & Drive",
+        "body": "Funds are paid directly to the seller and you collect the keys."
+      }
+    ],
+    "guideTitle": "Private sale safety & settlement",
+    "guideSubtitle": "How we help protect both you and the seller when buying privately in Western Australia.",
+    "guideCards": [
+      {
+        "icon": "badge",
+        "title": "Seller ID & rego match",
+        "body": "We verify the seller's driver's licence, WA registration papers, and VIN/engine number before any funds are released."
+      },
+      {
+        "icon": "fact_check",
+        "title": "Clearing existing finance",
+        "body": "If a PPSR check shows money owing, the lender pays out the seller's financier first and sends the remainder to the seller."
+      },
+      {
+        "icon": "account_balance",
+        "title": "Direct bank settlement",
+        "body": "Settlement funds go straight to the seller's verified bank account—no carrying large sums of cash or risky transfers."
+      }
+    ],
+    "faqTitle": "Private sale loan FAQs",
+    "faqs": [
+      {
+        "q": "How does paying the private seller work?",
+        "a": "Once approved and verified, the lender transfers the settlement funds directly to the seller's bank account (or clears their existing loan first)."
+      },
+      {
+        "q": "What if the seller still owes money on the car?",
+        "a": "A PPSR check will show existing finance. The lender can pay out the seller's financier directly and send any remaining balance to the seller."
+      },
+      {
+        "q": "Do I need a mechanical inspection?",
+        "a": "Many lenders require an inspection or valuation for private sales, and it is also a smart safeguard before you commit."
+      },
+      {
+        "q": "Can I get pre-approved before I meet private sellers?",
+        "a": "Yes—pre-approval lets you inspect private cars knowing your budget, then we complete the vehicle checks once you pick one."
+      }
+    ],
+    "related": [
+      {
+        "slug": "used-car-loans",
+        "title": "Used Car Loans",
+        "body": "Finance for pre-owned cars, SUVs, and utes from WA dealers."
+      },
+      {
+        "slug": "new-car-loans",
+        "title": "New Car Loans",
+        "body": "Secured dealer finance for brand-new cars, EVs, and hybrids."
+      },
+      {
+        "slug": "refinancing",
+        "title": "Car Loan Refinancing",
+        "body": "Review your current car loan structure, payout figure, and term."
+      }
+    ],
+    "ctaTitle": "Found a private sale car in WA?",
+    "ctaBody": "Let our West Perth team help with PPSR checks, paperwork, and paying the seller.",
+    "ctaMascot": {
+      "url": "https://lh3.googleusercontent.com/aida/ALJJyrB0JBj2pjvMNeq4kBznXSB5PQ7qk_LPitArmYC9CDgwi8K82b7AH3mGRjvj7bcX8dUEAPE_RUPQ7j3XaVsArNvGv59nm06k6vzEAJ8xKk9plcsjWXmp9gjJW69XPiwIIiCc2_ZwbaAT5dyN5uFwsJWkcoHWOBZOhJoAt5q5nb421e9g2QQIAHp0-Eq97OYNONvNTW-22KNKj9Uz0uHhO2FF3xRnakehQHwvrAkz1mGUyKEWl8BBr9iFz3op",
+      "alt": "Quokka Car Loans mascot holding a car key"
+    }
+  },
+  {
+    "slug": "refinancing",
+    "navTitle": "Refinancing",
+    "navIcon": "autorenew",
+    "navDesc": "Review your current loan & terms",
+    "badge": "Car Loan Review • West Perth",
+    "title": "Car Loan Refinancing",
+    "heroLead": "Review your current car loan, payout figure, and exit fees side by side to see whether switching or restructuring fits your budget better.",
+    "heroMascot": {
+      "url": "https://lh3.googleusercontent.com/aida/ALJJyrB0JBj2pjvMNeq4kBznXSB5PQ7qk_LPitArmYC9CDgwi8K82b7AH3mGRjvj7bcX8dUEAPE_RUPQ7j3XaVsArNvGv59nm06k6vzEAJ8xKk9plcsjWXmp9gjJW69XPiwIIiCc2_ZwbaAT5dyN5uFwsJWkcoHWOBZOhJoAt5q5nb421e9g2QQIAHp0-Eq97OYNONvNTW-22KNKj9Uz0uHhO2FF3xRnakehQHwvrAkz1mGUyKEWl8BBr9iFz3op",
+      "alt": "Quokka Car Loans mascot holding a car key"
+    },
+    "whatTitle": "What is Car Loan Refinancing?",
+    "whatParagraphs": [
+      "Refinancing replaces your existing car loan with a new loan—either to review your repayments, adjust your remaining term, or finance an upcoming balloon (residual) payment at the end of your contract.",
+      "Before making a switch, we help you request an official payout figure from your current lender and factor in any exit or early termination fees, as well as noting that extending your loan over a longer term can cost more overall in total interest."
+    ],
+    "whatImage": null,
+    "keyFeaturesTitle": "Key features at a glance",
+    "keyFeatures": [
+      "Side-by-side review of your current loan and payout figure",
+      "Clear breakdown of exit fees and new setup costs",
+      "Options for refinancing an end-of-term balloon payment",
+      "Direct payout to your existing financier at settlement"
+    ],
+    "whoTitle": "Who it suits",
+    "whoCards": [
+      {
+        "icon": "sync_alt",
+        "title": "Existing borrowers",
+        "body": "Drivers whose income or credit profile has improved since taking out their original car loan."
+      },
+      {
+        "icon": "event_repeat",
+        "title": "Balloon payment holders",
+        "body": "Owners approaching the end of their term who want to keep the car and refinance the residual amount."
+      },
+      {
+        "icon": "tune",
+        "title": "Structure reviewers",
+        "body": "Borrowers who want to compare whether switching makes sense once exit and setup fees are counted."
+      }
+    ],
+    "benefitsTitle": "Benefits",
+    "benefits": [
+      "Review your current loan against alternative lender options",
+      "Refinance an end-of-term balloon payment instead of selling the car",
+      "Keep your existing vehicle with direct payout to your current lender",
+      "Plain-English comparison including fees before you decide"
+    ],
+    "considerTitle": "Things to consider",
+    "considerations": [
+      "Extending your loan over a longer term can cost more overall in total interest",
+      "Your current lender may charge exit or early termination fees in your payout figure",
+      "New loan establishment fees and vehicle age limits may apply",
+      "All applications are subject to lender assessment and approval criteria"
+    ],
+    "eligTitle": "Eligibility checklist",
+    "eligibility": [
+      "Aged 18 years or over",
+      "Australian citizen, permanent resident, or eligible visa holder",
+      "Regular verifiable income and current loan in good standing",
+      "Vehicle meets lender age and valuation criteria"
+    ],
+    "docsTitle": "Documents needed",
+    "documents": [
+      "Australian driver licence",
+      "Recent payslips, or tax returns and BAS if self-employed",
+      "Current car loan statement and official payout figure",
+      "Vehicle registration details and current odometer reading"
+    ],
+    "stepsTitle": "How it works",
+    "steps": [
+      {
+        "label": "Step 1",
+        "title": "Review",
+        "body": "Share your current loan details and request a payout figure from your lender."
+      },
+      {
+        "label": "Step 2",
+        "title": "Compare",
+        "body": "We compare eligible options, factoring in exit fees and total term cost."
+      },
+      {
+        "label": "Step 3",
+        "title": "Approve",
+        "body": "If switching makes sense for you, we lodge the new application."
+      },
+      {
+        "label": "Step 4",
+        "title": "Settle",
+        "body": "Your new lender pays out the old loan directly and you continue driving."
+      }
+    ],
+    "guideTitle": "Refinancing checklist",
+    "guideSubtitle": "Key things to compare before switching your current car loan to a new lender.",
+    "guideCards": [
+      {
+        "icon": "receipt_long",
+        "title": "Request your payout figure",
+        "body": "Ask your current lender for an up-to-date payout letter showing the remaining balance, any early exit fees, and the valid-until date."
+      },
+      {
+        "icon": "schedule",
+        "title": "Watch the remaining term",
+        "body": "Extending your loan over a longer term can reduce monthly repayments, but it may increase the total interest paid overall."
+      },
+      {
+        "icon": "savings",
+        "title": "Compare total loan costs",
+        "body": "Look at establishment fees, ongoing monthly fees, and any discharge charges alongside the new comparison rate."
+      }
+    ],
+    "faqTitle": "Refinancing FAQs",
+    "faqs": [
+      {
+        "q": "What is a payout figure?",
+        "a": "A payout figure is the total amount required to close your current loan on a given date, including any remaining principal, accrued interest, and applicable exit fees."
+      },
+      {
+        "q": "Will I have to pay exit fees on my current loan?",
+        "a": "Exit or early termination fees depend on your existing contract. We check your payout figure first so you can weigh any fees against potential savings."
+      },
+      {
+        "q": "Does a longer loan term cost more?",
+        "a": "Yes—while a longer term can lower your regular repayments, stretching the loan over more years can cost more overall in total interest."
+      },
+      {
+        "q": "Can I refinance a balloon payment at the end of my loan?",
+        "a": "Yes, if you want to keep your vehicle rather than paying the lump sum in cash or trading it in, refinancing the balloon is a common option."
+      }
+    ],
+    "related": [
+      {
+        "slug": "new-car-loans",
+        "title": "New Car Loans",
+        "body": "Secured dealer finance for brand-new cars, EVs, and hybrids."
+      },
+      {
+        "slug": "used-car-loans",
+        "title": "Used Car Loans",
+        "body": "Finance for pre-owned cars, SUVs, and utes from WA dealers."
+      },
+      {
+        "slug": "private-sale-loans",
+        "title": "Private Sale Loans",
+        "body": "Guided PPSR checks and direct seller settlement for private buys."
+      }
+    ],
+    "ctaTitle": "Want us to review your current car loan?",
+    "ctaBody": "Our West Perth team can walk through your payout figure and compare options clearly.",
+    "ctaMascot": {
+      "url": "https://lh3.googleusercontent.com/aida/ALJJyrCJ0a4ZA40qKz5ASNvOwTa-fTLlSku9KzQh18rZQotudvthDh6dURqFpb55LV0H_uZga3DiLxam60kEiW8cP7dbzBlHcwvGxEgm2ErbMvFI_zf2VaMg6kfZtaprslFzFvnPgcSB3sQ70AxN4wmMVGrJE0NMyRKJikkYgE19aCubh627PCXeXc-KOKRiaDl59FnhtXRIiwQJARciIAuwXVzPOKYqNw9gOTTOhk6lWebU4Vb4cqf2zeTjhTo",
+      "alt": "Quokka Car Loans mascot holding a checklist"
+    }
+  },
+  {
+    "slug": "bad-credit-car-loans",
+    "navTitle": "Bad Credit Car Loans",
+    "navIcon": "support_agent",
+    "navDesc": "Respectful options for imperfect credit",
+    "badge": "Specialist Credit Support • West Perth & WA",
+    "title": "Bad Credit Car Loans",
+    "heroLead": "Respectful, non-judgemental vehicle finance support for Western Australians with past defaults, paid listings, or limited credit history—assessed responsibly around your current affordability.",
+    "heroMascot": {
+      "url": "https://lh3.googleusercontent.com/aida/ALJJyrCJ0a4ZA40qKz5ASNvOwTa-fTLlSku9KzQh18rZQotudvthDh6dURqFpb55LV0H_uZga3DiLxam60kEiW8cP7dbzBlHcwvGxEgm2ErbMvFI_zf2VaMg6kfZtaprslFzFvnPgcSB3sQ70AxN4wmMVGrJE0NMyRKJikkYgE19aCubh627PCXeXc-KOKRiaDl59FnhtXRIiwQJARciIAuwXVzPOKYqNw9gOTTOhk6lWebU4Vb4cqf2zeTjhTo",
+      "alt": "Quokka Car Loans mascot holding a checklist"
+    },
+    "whatTitle": "What is a Bad Credit Car Loan?",
+    "whatParagraphs": [
+      "A Bad Credit Car Loan is a vehicle finance option arranged through specialist lenders who look beyond a credit score alone—taking into account your current income, stability, and the story behind past defaults or limited credit history.",
+      "We take a respectful, straightforward approach and follow responsible lending practices. Every application is assessed on whether the repayments are genuinely affordable for your situation, and we explain upfront that rates and fees may be higher than standard prime loans."
+    ],
+    "whatImage": null,
+    "keyFeaturesTitle": "Key features at a glance",
+    "keyFeatures": [
+      "Respectful, confidential review without judgement",
+      "Options for past defaults, discharged bankruptcies, or thin credit files",
+      "Responsible lending assessment based on current affordability",
+      "Clear upfront explanation that rates and fees may be higher"
+    ],
+    "whoTitle": "Who it suits",
+    "whoCards": [
+      {
+        "icon": "history",
+        "title": "Past credit bumps",
+        "body": "Drivers with paid or older defaults, late payments, or a past financial setback who are now back on steady footing."
+      },
+      {
+        "icon": "person_add",
+        "title": "Limited credit history",
+        "body": "First-time borrowers or newcomers to Australia who have regular income but haven't built a long local credit file yet."
+      },
+      {
+        "icon": "commute",
+        "title": "Essential transport needs",
+        "body": "WA workers, FIFO commuters, and families who need a reliable vehicle to get to work and manage daily life."
+      }
+    ],
+    "benefitsTitle": "Benefits",
+    "benefits": [
+      "Access to specialist lenders who consider your full current situation",
+      "We check your eligibility carefully before lodging formal applications",
+      "Consistent on-time repayments may help demonstrate positive credit behaviour",
+      "Plain-English guidance from our West Perth team at every step"
+    ],
+    "considerTitle": "Things to consider",
+    "considerations": [
+      "Interest rates and establishment or monthly fees may be higher than standard loans",
+      "Lenders may require a deposit, a newer vehicle, or specific loan term limits",
+      "Responsible lending rules mean we never recommend a loan you cannot comfortably afford",
+      "Approval is never automatic and remains subject to lender assessment and criteria"
+    ],
+    "eligTitle": "Eligibility checklist",
+    "eligibility": [
+      "Aged 18 years or over",
+      "Australian citizen, permanent resident, or eligible visa holder",
+      "Stable, verifiable income sufficient to cover living expenses and repayments",
+      "Full disclosure of any unpaid defaults, current arrangements, and regular income sources"
+    ],
+    "docsTitle": "Documents needed",
+    "documents": [
+      "Current Australian driver licence (or acceptable photo ID)",
+      "Recent payslips, Centrelink income statements (where accepted), or tax returns",
+      "Recent bank statements to verify income and regular living expenses",
+      "Brief context on any past credit events or paid default receipts (if applicable)"
+    ],
+    "stepsTitle": "How it works",
+    "steps": [
+      {
+        "label": "Step 1",
+        "title": "Confidential Chat",
+        "body": "Tell us about your current income, budget, and credit history without pressure or judgement."
+      },
+      {
+        "label": "Step 2",
+        "title": "Responsible Match",
+        "body": "We check which specialist lenders fit your profile before lodging a formal credit enquiry."
+      },
+      {
+        "label": "Step 3",
+        "title": "Clear Offer",
+        "body": "We walk through the rate, fees, and total repayment cost so there are no surprises."
+      },
+      {
+        "label": "Step 4",
+        "title": "Settle & Drive",
+        "body": "Once approved and verified, we coordinate settlement with your seller or WA dealer."
+      }
+    ],
+    "guideTitle": "Steps to strengthen your application",
+    "guideSubtitle": "Practical ways to prepare when applying with past credit defaults or a limited credit history.",
+    "guideCards": [
+      {
+        "icon": "fact_check",
+        "title": "Know your credit report",
+        "body": "Check your Equifax or Illion report beforehand so you can explain any paid or settled defaults clearly."
+      },
+      {
+        "icon": "account_balance_wallet",
+        "title": "Show steady income & savings",
+        "body": "Recent payslips and consistent bank statement history help lenders assess affordability under responsible lending rules."
+      },
+      {
+        "icon": "directions_car",
+        "title": "Choose a suitable vehicle",
+        "body": "Newer vehicles with clear title and reasonable kilometres are often easier to match with specialist lenders."
+      }
+    ],
+    "faqTitle": "Bad credit car loan FAQs",
+    "faqs": [
+      {
+        "q": "Can I apply if I have past defaults or a limited credit history?",
+        "a": "Yes, some specialist lenders consider applicants with paid or older defaults, or limited credit history, provided current income and expenses support the repayments."
+      },
+      {
+        "q": "Will rates and fees be higher with bad credit?",
+        "a": "Generally yes—interest rates, risk fees, or establishment charges may be higher to reflect credit history. We show you the full cost upfront before you decide."
+      },
+      {
+        "q": "Will talking to Quokka Car Loans hurt my credit score?",
+        "a": "An initial conversation and document review does not lodge a formal credit application. A credit enquiry only occurs when you choose to proceed with a lender."
+      },
+      {
+        "q": "Can I refinance later if my credit improves?",
+        "a": "Yes, after a period of consistent repayments and improved credit standing, you can ask us to review whether refinancing makes financial sense (factoring in any exit fees)."
+      }
+    ],
+    "related": [
+      {
+        "slug": "used-car-loans",
+        "title": "Used Car Loans",
+        "body": "Finance for pre-owned cars, SUVs, and utes from WA dealers."
+      },
+      {
+        "slug": "refinancing",
+        "title": "Car Loan Refinancing",
+        "body": "Review your current loan structure, payout figure, and term."
+      },
+      {
+        "slug": "private-sale-loans",
+        "title": "Private Sale Loans",
+        "body": "Guided PPSR checks and direct seller settlement for private buys."
+      }
+    ],
+    "ctaTitle": "Want a confidential, obligation-free chat?",
+    "ctaBody": "Speak with our West Perth team to explore responsible options tailored to your current situation.",
+    "ctaMascot": {
+      "url": "https://lh3.googleusercontent.com/aida/ALJJyrB0JBj2pjvMNeq4kBznXSB5PQ7qk_LPitArmYC9CDgwi8K82b7AH3mGRjvj7bcX8dUEAPE_RUPQ7j3XaVsArNvGv59nm06k6vzEAJ8xKk9plcsjWXmp9gjJW69XPiwIIiCc2_ZwbaAT5dyN5uFwsJWkcoHWOBZOhJoAt5q5nb421e9g2QQIAHp0-Eq97OYNONvNTW-22KNKj9Uz0uHhO2FF3xRnakehQHwvrAkz1mGUyKEWl8BBr9iFz3op",
+      "alt": "Quokka Car Loans mascot holding a car key"
+    }
+  },
+  {
+    "slug": "business-vehicle-finance",
+    "navTitle": "Business Vehicle Finance",
+    "navIcon": "local_shipping",
+    "navDesc": "Utes, vans & fleets for ABN holders",
+    "badge": "Commercial & ABN Finance • WA",
+    "title": "Business Vehicle Finance",
+    "heroLead": "Chattel mortgage and commercial lease options for ABN holders—covering utes, vans, company cars, and growing WA fleets, including low-doc enquiry pathways.",
+    "heroMascot": {
+      "url": "https://lh3.googleusercontent.com/aida/ALJJyrAs5FhBye6GCslZSYaySp5Vqm7yNXEKo5VcwCRjZriG-NHSUFWGjlOru1kASl3ASJsHXAaINluM820FEKt_AK2jE0KYde0XVVXry5PzGNXlck4DsdqjmRxX1TIBjlvj1FR_U0nN2Xllk5Q6UfJfA_v7vey8wO4bepAlyUT4sw6hkSJVJ62xdA0y5YHUmcEDI6Up8VTl5D6zpKQBzQAk5-2xehbx0thWRhmDaPJeycSRxMP1rZh8wM9X_WnH",
+      "alt": "Quokka Car Loans mascot leaning on a business vehicle"
+    },
+    "whatTitle": "What is Business Vehicle Finance?",
+    "whatParagraphs": [
+      "Business Vehicle Finance helps sole traders, partnerships, trusts, and companies with an active ABN fund vehicles used predominantly for business purposes—from a single work ute or delivery van to a multi-vehicle fleet.",
+      "Common structures include a chattel mortgage (where your business owns the vehicle from day one) or a finance lease (where the lender owns the vehicle and leases it to your business). Always speak to your accountant about tax, GST, and depreciation implications before choosing a structure."
+    ],
+    "whatImage": null,
+    "keyFeaturesTitle": "Key features at a glance",
+    "keyFeatures": [
+      "Chattel mortgage and commercial lease structures",
+      "Utes, vans, light trucks, and fleet vehicles",
+      "Low-doc enquiries available for eligible ABN holders",
+      "Optional balloon (residual) payments to manage cash flow"
+    ],
+    "whoTitle": "Who it suits",
+    "whoCards": [
+      {
+        "icon": "construction",
+        "title": "Tradies & sole traders",
+        "body": "WA contractors and sole traders upgrading a work ute, 4WD, or van without tying up working capital."
+      },
+      {
+        "icon": "local_shipping",
+        "title": "Growing fleets",
+        "body": "Small and medium businesses adding multiple service vans, delivery vehicles, or staff cars."
+      },
+      {
+        "icon": "receipt_long",
+        "title": "Low-doc ABN applicants",
+        "body": "Established ABN holders who meet lender criteria and want to enquire using BAS or bank statements."
+      }
+    ],
+    "benefitsTitle": "Benefits",
+    "benefits": [
+      "Preserve business cash flow instead of paying the full vehicle price upfront",
+      "Tailor chattel mortgage or lease terms and balloon options to your budget",
+      "Low-doc pathways available for eligible businesses with an active ABN",
+      "Single-vehicle or multi-vehicle fleet support from our West Perth team"
+    ],
+    "considerTitle": "Things to consider",
+    "considerations": [
+      "Speak to your accountant about tax, GST credits, and depreciation before signing",
+      "Low-doc eligibility depends on ABN age, GST registration, and property or deposit criteria",
+      "Balloon or residual payments leave a lump sum due at the end of the term",
+      "Commercial finance is subject to lender assessment, security, and approval criteria"
+    ],
+    "eligTitle": "Eligibility checklist",
+    "eligibility": [
+      "Active Australian Business Number (ABN) or ACN",
+      "Vehicle used predominantly for business or commercial purposes",
+      "Demonstrated business trading history or verifiable cash flow",
+      "Active trading history and GST registration (requirements vary for low-doc options)"
+    ],
+    "docsTitle": "Documents needed",
+    "documents": [
+      "Director or sole trader photo ID and ABN / company details",
+      "Business financials, tax returns, or BAS statements (depending on full-doc or low-doc)",
+      "Business bank statements (where requested by the lender)",
+      "Tax invoice or quote for the ute, van, or fleet vehicle"
+    ],
+    "stepsTitle": "How it works",
+    "steps": [
+      {
+        "label": "Step 1",
+        "title": "Enquire",
+        "body": "Share your ABN, vehicle type (ute, van, or fleet), and preferred term or balloon."
+      },
+      {
+        "label": "Step 2",
+        "title": "Structure",
+        "body": "Compare chattel mortgage and lease options—and confirm tax structure with your accountant."
+      },
+      {
+        "label": "Step 3",
+        "title": "Approve",
+        "body": "We lodge your full-doc or low-doc application with the selected commercial lender."
+      },
+      {
+        "label": "Step 4",
+        "title": "Hit the Road",
+        "body": "We settle directly with the dealership or supplier so your business keeps moving."
+      }
+    ],
+    "guideTitle": "Business structure & tax essentials",
+    "guideSubtitle": "What ABN holders and WA business owners should check before choosing a commercial vehicle facility.",
+    "guideCards": [
+      {
+        "icon": "business_center",
+        "title": "Match the facility to cash flow",
+        "body": "Chattel mortgages, commercial hire purchase, and finance leases each treat ownership, GST, and balloon payments differently."
+      },
+      {
+        "icon": "description",
+        "title": "Full-doc vs low-doc pathways",
+        "body": "Depending on your ABN age, GST registration, and trading history, lenders may ask for financials or BAS statements."
+      },
+      {
+        "icon": "calculate",
+        "title": "Speak to your accountant",
+        "body": "Always speak to your accountant about tax deductions, GST input credits, and depreciation before signing."
+      }
+    ],
+    "faqTitle": "Business vehicle finance FAQs",
+    "faqs": [
+      {
+        "q": "What is the difference between a chattel mortgage and a lease?",
+        "a": "With a chattel mortgage, your business owns the vehicle from the start and uses it as security. With a finance lease, the financier owns the vehicle during the term and leases it to your business. Speak to your accountant about which suits your tax position."
+      },
+      {
+        "q": "Can I make a low-doc enquiry with my ABN?",
+        "a": "Low-doc options depend on the lender and generally consider your ABN trading period, GST registration status, credit history, and whether you hold property or asset backing. We confirm which pathway suits before you apply."
+      },
+      {
+        "q": "Can you finance multiple utes, vans, or fleet vehicles?",
+        "a": "Yes, we can assist with individual commercial vehicles as well as multi-vehicle fleet upgrades for WA businesses."
+      },
+      {
+        "q": "Does Quokka Car Loans provide tax advice?",
+        "a": "No—we arrange the finance structure, so you should always speak to your accountant about tax, GST, and depreciation rules for your business."
+      }
+    ],
+    "related": [
+      {
+        "slug": "novated-leasing",
+        "title": "Novated Leasing",
+        "body": "Salary packaging a vehicle through an employer payroll arrangement."
+      },
+      {
+        "slug": "new-car-loans",
+        "title": "New Car Loans",
+        "body": "Secured dealer finance for brand-new cars, EVs, and hybrids."
+      },
+      {
+        "slug": "refinancing",
+        "title": "Car Loan Refinancing",
+        "body": "Review your current loan structure, payout figure, and term."
+      }
+    ],
+    "ctaTitle": "Upgrading a work ute, van, or fleet?",
+    "ctaBody": "Chat with our West Perth commercial finance team or request an obligation-free quote.",
+    "ctaMascot": {
+      "url": "https://lh3.googleusercontent.com/aida/ALJJyrB0JBj2pjvMNeq4kBznXSB5PQ7qk_LPitArmYC9CDgwi8K82b7AH3mGRjvj7bcX8dUEAPE_RUPQ7j3XaVsArNvGv59nm06k6vzEAJ8xKk9plcsjWXmp9gjJW69XPiwIIiCc2_ZwbaAT5dyN5uFwsJWkcoHWOBZOhJoAt5q5nb421e9g2QQIAHp0-Eq97OYNONvNTW-22KNKj9Uz0uHhO2FF3xRnakehQHwvrAkz1mGUyKEWl8BBr9iFz3op",
+      "alt": "Quokka Car Loans mascot holding a car key"
+    }
+  },
+  {
+    "slug": "novated-leasing",
+    "navTitle": "Novated Leasing",
+    "navIcon": "badge",
+    "navDesc": "Salary packaging via your employer",
+    "badge": "Salary Packaging • West Perth & WA",
+    "title": "Novated Leasing",
+    "heroLead": "Salary package a new or eligible used car through your employer—combining vehicle finance and running costs into a single payroll arrangement, with a clear residual payment at the end.",
+    "heroMascot": {
+      "url": "https://lh3.googleusercontent.com/aida/ALJJyrDms3iZuYQzPnYX6U9-VwgxtixmlwaogbdGrMCH9iOvZtqn3JLPob1r9n0sOSaWR0CAnzpFWCDJoChBzklcBAE8ldkkIcFwVabi-oFbn21n96WsirI8DQMzpXiWNS3_-D8H9-SagsQm0ZvFrCw9K9EjMnbsGXLRClDOWfnq7z6JbGCnRXiJNIPfV2wW3xQ8dY8EtwOHCOy46E7cqUQLil-XBRwEmRuL-t2ItLJj-XBQ14IiWB9-izGl-wKc",
+      "alt": "Quokka Car Loans mascot driving a car"
+    },
+    "whatTitle": "What is Novated Leasing?",
+    "whatParagraphs": [
+      "A novated lease is a three-way agreement between you (the employee), your employer, and the financier. For the employee, lease payments and budgeted running costs are deducted through payroll using pre-tax and post-tax salary.",
+      "For the employer, it is a straightforward way to offer a valued workplace benefit without taking on the vehicle as a company asset—payroll simply remits the agreed deductions while you remain employed there."
+    ],
+    "whatImage": null,
+    "keyFeaturesTitle": "Key features at a glance",
+    "keyFeatures": [
+      "Salary packaging through your employer's payroll",
+      "Works for both employees and employers via a deed of novation",
+      "Optional budgeting for rego, insurance, servicing, and fuel or charging",
+      "End-of-term residual payment (ATO guidelines apply)"
+    ],
+    "whoTitle": "Who it suits",
+    "whoCards": [
+      {
+        "icon": "badge",
+        "title": "PAYG employees",
+        "body": "Permanent full-time or part-time employees whose WA employer supports salary packaging."
+      },
+      {
+        "icon": "business",
+        "title": "Supportive employers",
+        "body": "Organisations wanting to offer salary-packaged vehicles to staff with minimal administrative overhead."
+      },
+      {
+        "icon": "electric_bolt",
+        "title": "EV & new-car drivers",
+        "body": "Drivers comparing an eligible electric vehicle or new car under current Australian salary packaging rules."
+      }
+    ],
+    "benefitsTitle": "Benefits",
+    "benefits": [
+      "Consolidates finance and estimated running costs into regular payroll deductions",
+      "Potential pre-tax salary packaging efficiencies (speak to your tax adviser)",
+      "Simple for employers: no residual value risk sits on the employer's books",
+      "Choose your own car from a dealership or eligible private seller"
+    ],
+    "considerTitle": "Things to consider",
+    "considerations": [
+      "If you change jobs, the novation pauses and lease payments become your direct responsibility unless re-novated with your new employer",
+      "A residual (balloon) payment is due at the end of the lease—you can pay it out, refinance it, or trade in the car",
+      "Admin fees, FBT rules, and reportable fringe benefit amounts may affect your tax or government benefits—speak to your accountant",
+      "Requires employer sign-off and lender credit approval"
+    ],
+    "eligTitle": "Eligibility checklist",
+    "eligibility": [
+      "Aged 18 years or over and employed on a permanent PAYG basis",
+      "Employer agrees to participate in a novated lease arrangement",
+      "Vehicle meets lender age and ATO residual value guidelines",
+      "Meets lender credit and affordability assessment criteria"
+    ],
+    "docsTitle": "Documents needed",
+    "documents": [
+      "Current Australian driver licence (or acceptable photo ID)",
+      "Recent payslips and employment confirmation details",
+      "Employer payroll contact and signed Deed of Novation",
+      "Vehicle quote or dealer tax invoice"
+    ],
+    "stepsTitle": "How it works",
+    "steps": [
+      {
+        "label": "Step 1",
+        "title": "Confirm Employer",
+        "body": "Check that your employer offers salary packaging and share your vehicle budget."
+      },
+      {
+        "label": "Step 2",
+        "title": "Quote & Residual",
+        "body": "We prepare lease figures including term, estimated running costs, and residual payment."
+      },
+      {
+        "label": "Step 3",
+        "title": "Approve & Novate",
+        "body": "You and your employer sign the novation agreement alongside finance approval."
+      },
+      {
+        "label": "Step 4",
+        "title": "Drive & Package",
+        "body": "Collect your car while payroll handles your regular scheduled deductions."
+      }
+    ],
+    "guideTitle": "How novated leasing works",
+    "guideSubtitle": "Key stages from choosing your vehicle to packaging payments and managing the end-of-lease residual.",
+    "guideCards": [
+      {
+        "icon": "handshake",
+        "title": "Three-way agreement",
+        "body": "You, your employer, and the financier sign a Deed of Novation so lease payments are deducted from your pay."
+      },
+      {
+        "icon": "ev_station",
+        "title": "Running costs & EV eligibility",
+        "body": "Fuel or charging, servicing, registration, and insurance can be budgeted together. Speak to your tax adviser about FBT rules."
+      },
+      {
+        "icon": "autorenew",
+        "title": "End-of-lease options",
+        "body": "When the term ends, you can pay out the ATO-guideline residual, refinance it, or trade in and start a new lease."
+      }
+    ],
+    "faqTitle": "Novated leasing FAQs",
+    "faqs": [
+      {
+        "q": "What happens if I change jobs during my novated lease?",
+        "a": "The novation with your previous employer ends and the lease payments revert to you directly. If your new employer supports novated leasing, the lease can usually be re-novated to them."
+      },
+      {
+        "q": "What is the residual payment at the end of the lease?",
+        "a": "It is the remaining lump sum set at the start of the lease (in line with ATO guidelines). At the end of the term, you can pay it out, refinance it, or sell/trade in the vehicle."
+      },
+      {
+        "q": "How does it work for my employer?",
+        "a": "Your employer signs a Deed of Novation and deducts the agreed lease and running cost amounts from your pay, without taking ownership or residual risk for the vehicle."
+      },
+      {
+        "q": "Can I novate a used car or an electric vehicle?",
+        "a": "Yes—both new cars (including eligible EVs) and qualifying used cars can be novated, subject to lender age limits and your employer's policy."
+      }
+    ],
+    "related": [
+      {
+        "slug": "new-car-loans",
+        "title": "New Car Loans",
+        "body": "Secured dealer finance for brand-new cars, EVs, and hybrids."
+      },
+      {
+        "slug": "business-vehicle-finance",
+        "title": "Business Vehicle Finance",
+        "body": "Chattel mortgage and lease options for ABN holders and fleets."
+      },
+      {
+        "slug": "refinancing",
+        "title": "Car Loan Refinancing",
+        "body": "Review your current loan structure, payout figure, or residual."
+      }
+    ],
+    "ctaTitle": "Exploring novated leasing in WA?",
+    "ctaBody": "Speak with our West Perth team to compare novated lease figures alongside standard car finance.",
+    "ctaMascot": {
+      "url": "https://lh3.googleusercontent.com/aida/ALJJyrB0JBj2pjvMNeq4kBznXSB5PQ7qk_LPitArmYC9CDgwi8K82b7AH3mGRjvj7bcX8dUEAPE_RUPQ7j3XaVsArNvGv59nm06k6vzEAJ8xKk9plcsjWXmp9gjJW69XPiwIIiCc2_ZwbaAT5dyN5uFwsJWkcoHWOBZOhJoAt5q5nb421e9g2QQIAHp0-Eq97OYNONvNTW-22KNKj9Uz0uHhO2FF3xRnakehQHwvrAkz1mGUyKEWl8BBr9iFz3op",
+      "alt": "Quokka Car Loans mascot holding a car key"
+    }
+  },
+  {
+    "slug": "caravan-motorbike-leisure-loans",
+    "navTitle": "Caravan, Motorbike & Leisure Loans",
+    "navIcon": "rv_hookup",
+    "navDesc": "Caravans, bikes, boats & trailers",
+    "badge": "WA Road Trips & Adventure • Perth & Regional",
+    "title": "Caravan, Motorbike & Leisure Loans",
+    "heroLead": "Explore Western Australia from Margaret River to Ningaloo—with tailored finance for caravans, camper trailers, motorbikes, and boats.",
+    "heroMascot": {
+      "url": "https://lh3.googleusercontent.com/aida/ALJJyrDNpW4Y1g-Xp9Y5ZE6o8n-fKp0nEQg1Nwbg0uPUOWg2pY_W7PIP1FnjSbSDu8zsgv6AhffKIPaHFWt_hMfsduTLjBXYquZsS0_qyJHUyMTtKZQVvD-5zkgFpibwrEOzSSP0t7lQxMeB6JzFn60ZoigO6mnT5ugPo-w9ULrcvgjJzo1rJmOFWGXph_MSEGiJFFG-4I5Qh7Qr6X5Nvy4-dPzPvrus31LOMkPqTliabuqfU0NEObpW_eBbTOJK",
+      "alt": "Quokka Car Loans mascot riding a motorbike"
+    },
+    "whatTitle": "What is a Caravan, Motorbike & Leisure Loan?",
+    "whatParagraphs": [
+      "A Leisure Loan is a dedicated finance option for recreational assets—covering off-road caravans, camper trailers, motorbikes, scooters, and trailer boats purchased from licensed WA dealers or eligible private sellers.",
+      "Whether you are planning weekend coastal escapes or a lap around Western Australia, we compare lenders that understand recreational asset valuations, registration, and marine or PPSR checks."
+    ],
+    "whatImage": {
+      "url": "https://lh3.googleusercontent.com/aida/ALJJyrBf94dMHEUaIdyHb_rIaZTH4n8yk17DRha5bwrM7KMxWzCm7RgFfEMMiiTLC50-uqsVM3-r26prLeV04-oopVuNBBD9oAsV96TMBVNztXDFz5Uii9s0UvPQ4zsVIQxZUvy5Q80l95iUQqHdm2ypmg7c7lVjxxyvbPjhxmP3PF-aOPU93l-LJTdV1friYUjAM7smwfsIzvUYSPynnX_cQwV49iH9C0v4WSF7jNmkAxHkrfvNHBzWOrFqTXGjq4OFHA",
+      "alt": "4WD towing a caravan along a sunny Western Australian coastal highway"
+    },
+    "keyFeaturesTitle": "Key features at a glance",
+    "keyFeatures": [
+      "Caravans, camper trailers, and motorhomes",
+      "Road bikes, adventure bikes, and cruisers",
+      "Boats, jet skis, and marine craft",
+      "Dealer and private-sale leisure finance pathways"
+    ],
+    "whoTitle": "Who it suits",
+    "whoCards": [
+      {
+        "icon": "rv_hookup",
+        "title": "Caravan & camper travellers",
+        "body": "Families and grey nomads gearing up for WA road trips in a new or pre-owned caravan or camper trailer."
+      },
+      {
+        "icon": "two_wheeler",
+        "title": "Motorbike riders",
+        "body": "Commuters and weekend riders purchasing a road bike, tourer, or dual-sport motorcycle."
+      },
+      {
+        "icon": "directions_boat",
+        "title": "Boating enthusiasts",
+        "body": "Boaters financing a tinny, centre console, or family cruiser for Perth waterways and coastal trips."
+      }
+    ],
+    "benefitsTitle": "Benefits",
+    "benefits": [
+      "Secured loan options using the caravan, motorbike, or boat as security",
+      "Flexible loan terms tailored to your household budget",
+      "Available for both licensed WA dealerships and private sellers",
+      "Guided PPSR checks to confirm clear title before settlement"
+    ],
+    "considerTitle": "Things to consider",
+    "considerations": [
+      "Comprehensive insurance (including marine or off-road cover where applicable) is typically required",
+      "Older caravans, off-road trailers, or boats may have specific lender age limits or valuation checks",
+      "Private-sale leisure buys may require additional seller verification and inspections",
+      "All applications are subject to lender assessment and approval criteria"
+    ],
+    "eligTitle": "Eligibility checklist",
+    "eligibility": [
+      "Aged 18 years or over",
+      "Australian citizen, permanent resident, or eligible visa holder",
+      "Regular verifiable income",
+      "Caravan, camper, motorbike, or boat meets lender age and registration criteria"
+    ],
+    "docsTitle": "Documents needed",
+    "documents": [
+      "Current Australian driver licence (or acceptable photo ID)",
+      "Recent payslips, or tax returns and BAS if self-employed",
+      "Dealer tax invoice or private seller agreement and registration details",
+      "Hull/HIN, VIN, or chassis number for PPSR and valuation checks"
+    ],
+    "stepsTitle": "How it works",
+    "steps": [
+      {
+        "label": "Step 1",
+        "title": "Enquire",
+        "body": "Tell us whether you are shopping for a caravan, camper trailer, motorbike, or boat."
+      },
+      {
+        "label": "Step 2",
+        "title": "Compare",
+        "body": "We match your leisure asset with lenders that accept dealer or private-sale purchases."
+      },
+      {
+        "label": "Step 3",
+        "title": "Approve",
+        "body": "We run PPSR checks and submit your documents for formal assessment."
+      },
+      {
+        "label": "Step 4",
+        "title": "Hit the Road",
+        "body": "We settle directly with the dealer or seller so you can start your next WA adventure."
+      }
+    ],
+    "guideTitle": "WA leisure finance checklist",
+    "guideSubtitle": "What to check before financing a caravan, camper trailer, motorbike, or boat in Western Australia.",
+    "guideCards": [
+      {
+        "icon": "rv_hookup",
+        "title": "Dealer or private sale",
+        "body": "We can compare options whether you buy from a WA dealership, a caravan expo, or a verified private seller."
+      },
+      {
+        "icon": "policy",
+        "title": "PPSR & comprehensive insurance",
+        "body": "Secured leisure loans require a clear PPSR title check and comprehensive insurance noting the lender prior to settlement."
+      },
+      {
+        "icon": "explore",
+        "title": "Tow capacity & weights",
+        "body": "Before signing for a caravan or boat, check your tow vehicle's braked towing capacity, ATM, and ball weight limits."
+      }
+    ],
+    "faqTitle": "Caravan, motorbike & leisure FAQs",
+    "faqs": [
+      {
+        "q": "Can I finance a private-sale caravan, motorbike, or boat?",
+        "a": "Yes, selected lenders finance private-sale caravans, camper trailers, motorbikes, and boats after completing PPSR checks, seller verification, and asset inspections where required."
+      },
+      {
+        "q": "Are there age limits on caravans or boats?",
+        "a": "Age limits vary by lender and asset type. Newer touring caravans, motorbikes, and marine craft often qualify for secured leisure finance, while older assets may require a shorter term or a different loan structure."
+      },
+      {
+        "q": "Do I need comprehensive insurance before settlement?",
+        "a": "Yes, for secured leisure loans, lenders generally require proof of comprehensive insurance noting their interest before releasing settlement funds."
+      },
+      {
+        "q": "Can I get pre-approval before visiting a WA caravan or bike show?",
+        "a": "Yes, pre-approval can give you a clear budget before you compare models at a dealership or WA expo."
+      }
+    ],
+    "related": [
+      {
+        "slug": "private-sale-loans",
+        "title": "Private Sale Loans",
+        "body": "Guided PPSR checks and direct seller settlement for private buys."
+      },
+      {
+        "slug": "used-car-loans",
+        "title": "Used Car Loans",
+        "body": "Finance for pre-owned cars, 4WDs, and tow vehicles from WA dealers."
+      },
+      {
+        "slug": "new-car-loans",
+        "title": "New Car Loans",
+        "body": "Secured dealer finance for brand-new cars, SUVs, and 4WDs."
+      }
+    ],
+    "ctaTitle": "Planning your next WA getaway?",
+    "ctaBody": "Speak with our West Perth team about caravan, camper, motorbike, or boat finance.",
+    "ctaMascot": {
+      "url": "https://lh3.googleusercontent.com/aida/ALJJyrB0JBj2pjvMNeq4kBznXSB5PQ7qk_LPitArmYC9CDgwi8K82b7AH3mGRjvj7bcX8dUEAPE_RUPQ7j3XaVsArNvGv59nm06k6vzEAJ8xKk9plcsjWXmp9gjJW69XPiwIIiCc2_ZwbaAT5dyN5uFwsJWkcoHWOBZOhJoAt5q5nb421e9g2QQIAHp0-Eq97OYNONvNTW-22KNKj9Uz0uHhO2FF3xRnakehQHwvrAkz1mGUyKEWl8BBr9iFz3op",
+      "alt": "Quokka Car Loans mascot holding a car key"
+    }
+  }
+]

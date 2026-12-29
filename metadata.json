@@ -1,0 +1,6 @@
+{
+  "name": "Quokka Car Loans",
+  "description": "West Perth car and vehicle finance specialists offering tailored loans for new cars, used cars, private sales, refinancing, business vehicles, novated leasing, and leisure finance across Western Australia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

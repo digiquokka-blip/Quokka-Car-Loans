@@ -1,0 +1,485 @@
+<!DOCTYPE html><html lang="en-AU"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Figma Interactive States — Quokka Car Loans</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a3bc66f0cb7d9482===../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-lime': '#B5E32A',
+        'brand-slate': '#566968',
+        'lime-tint': '#F9FFE6',
+        'mint-tint': '#E0F5F3',
+        'success': '#2E7D32',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#3E5150',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E0F5F3',
+        'light-on-primary-container': '#213433',
+        'light-secondary': '#4F6600',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C1F039',
+        'light-on-secondary-container': '#161F00',
+        'light-tertiary': '#604740',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE8',
+        'light-on-tertiary-container': '#2A1711',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#171D1C',
+        'light-surface': '#F8FDFC',
+        'light-on-surface': '#171D1C',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F7F6',
+        'light-surface-container': '#ECF2F1',
+        'light-surface-container-high': '#E0EBE9',
+        'light-on-surface-variant': '#424847',
+        'light-outline': '#727878',
+        'light-outline-variant': '#C2C8C7',
+        'dark-primary': '#B6CBC9',
+        'dark-on-primary': '#213433',
+        'dark-primary-container': '#384A49',
+        'dark-on-primary-container': '#D3E8E6',
+        'dark-secondary': '#B9E82F',
+        'dark-on-secondary': '#273500',
+        'dark-secondary-container': '#3B4D00',
+        'dark-on-secondary-container': '#D9FF75',
+        'dark-tertiary': '#E1BFB5',
+        'dark-on-tertiary': '#412B25',
+        'dark-tertiary-container': '#59413A',
+        'dark-on-tertiary-container': '#FFDBD0',
+        'dark-background': '#131413',
+        'dark-on-background': '#E4E2E1',
+        'dark-surface': '#171D1C',
+        'dark-on-surface': '#E4E2E1',
+        'dark-surface-container-lowest': '#0D0E0E',
+        'dark-surface-container-low': '#1B1C1B',
+        'dark-surface-container': '#212827',
+        'dark-surface-container-high': '#2C3231',
+        'dark-on-surface-variant': '#C2C8C7',
+        'dark-outline': '#8C9291',
+        'dark-outline-variant': '#424847',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-background font-body antialiased p-gutter-xl">
+  <div class="max-w-7xl mx-auto flex flex-col gap-gutter-xl">
+
+    <!-- 1. PATHWAY SELECTOR — ALL 5 STATES FOR FIGMA VARIANTS -->
+    <section class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-lg shadow-sm">
+      <div class="flex flex-col gap-gutter-xs border-b border-light-outline-variant pb-gutter-md">
+        <span class="font-label text-label-sm text-light-primary uppercase tracking-wider" data-design-text-token="label-sm">Figma Component Variants • Home Pathway Selector</span>
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">All 5 Vehicle &amp; Finance Pathway States</h2>
+        <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+          Each card below shows the active button and matching panel content so you can copy all five states directly into Figma and link them with On Click → Change to.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg">
+
+        <!-- State 1: Dealer Car -->
+        <article class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">directions_car</span>
+              <span data-design-text-token="label-md">Dealer Car (New or Used)</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">State 1 / 5</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-primary uppercase tracking-wider" data-design-text-token="label-sm">Dealership Purchase</span>
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Compare finance before you step onto the yard</h3>
+            <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Whether you are looking at a brand-new model or a quality used car from a WA dealership, we help you explore pre-approval and compare loan structures clearly before you sign.
+            </p>
+            <ul class="flex flex-col gap-gutter-xs pt-gutter-xs">
+              <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>Pre-approval options available</span>
+              </li>
+              <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>Fixed or balloon structures explained</span>
+              </li>
+              <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>Direct settlement with your dealer</span>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- State 2: Private Sale -->
+        <article class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">handshake</span>
+              <span data-design-text-token="label-md">Private Sale Vehicle</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">State 2 / 5</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-primary uppercase tracking-wider" data-design-text-token="label-sm">Private Seller</span>
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Guided finance for private car sales across WA</h3>
+            <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Buying from a private seller involves extra checks. We help coordinate PPSR verification, vehicle inspections, and direct payout to the seller or their existing financier.
+            </p>
+            <ul class="flex flex-col gap-gutter-xs pt-gutter-xs">
+              <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>PPSR &amp; title check guidance</span>
+              </li>
+              <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>Support with seller paperwork</span>
+              </li>
+              <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>Direct settlement coordination</span>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- State 3: Refinance -->
+        <article class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">sync_alt</span>
+              <span data-design-text-token="label-md">Refinance Current Loan</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">State 3 / 5</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-primary uppercase tracking-wider" data-design-text-token="label-sm">Refinancing</span>
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Review your existing car loan structure</h3>
+            <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              If your circumstances have changed or you want to adjust your remaining term or balloon payment, our West Perth team can review whether refinancing makes sense for you.
+            </p>
+            <ul class="flex flex-col gap-gutter-xs pt-gutter-xs">
+              <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>Side-by-side loan comparison</span>
+              </li>
+              <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>Payout figure coordination</span>
+              </li>
+              <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>Clear explanation of exit &amp; setup fees</span>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- State 4: Business & ABN -->
+        <article class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_shipping</span>
+              <span data-design-text-token="label-md">Business &amp; ABN Vehicles</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">State 4 / 5</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-primary uppercase tracking-wider" data-design-text-token="label-sm">Commercial &amp; ABN</span>
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Vehicle finance built for WA sole traders and businesses</h3>
+            <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              From single work utes to growing fleets, we help match chattel mortgage or commercial hire purchase options to your cash flow and tax structure.
+            </p>
+            <ul class="flex flex-col gap-gutter-xs pt-gutter-xs">
+              <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>Chattel mortgage &amp; commercial options</span>
+              </li>
+              <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>Low-doc &amp; full-doc pathways</span>
+              </li>
+              <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>Tailored to ABN &amp; fleet buyers</span>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- State 5: Caravan, Bike & Leisure -->
+        <article class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md lg:col-span-2">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">two_wheeler</span>
+              <span data-design-text-token="label-md">Caravan, Bike &amp; Leisure</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">State 5 / 5</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-primary uppercase tracking-wider" data-design-text-token="label-sm">Lifestyle &amp; Touring</span>
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Finance for caravans, camper trailers, motorbikes &amp; boats</h3>
+            <p class="text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Planning to hit the WA coast or outback? We help you compare secured finance options for touring caravans, road bikes, off-roaders, and leisure craft.
+            </p>
+            <ul class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm pt-gutter-xs">
+              <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>Dealer or private seller purchases</span>
+              </li>
+              <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>New and used leisure vehicles</span>
+              </li>
+              <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface" data-design-text-token="body-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg shrink-0" aria-hidden="true">check_circle</span>
+                <span>Personalised West Perth support</span>
+              </li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 2. BUTTON & TAB INTERACTION STATES (DEFAULT / HOVER / PRESSED / SELECTED) -->
+    <section class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-lg shadow-sm">
+      <div class="flex flex-col gap-gutter-xs border-b border-light-outline-variant pb-gutter-md">
+        <span class="font-label text-label-sm text-light-primary uppercase tracking-wider" data-design-text-token="label-sm">Figma Component Variants • Micro-Interactions</span>
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Button &amp; Filter Pill States</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+        <!-- Primary CTA states -->
+        <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Primary CTA</span>
+          <div class="flex flex-col gap-gutter-sm items-start">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Default</span>
+            <span class="inline-flex items-center gap-gutter-sm px-gutter-xl py-3 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg shadow-sm" data-design-text-token="label-lg">
+              <span>Get a Free Quote</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface-variant pt-2" data-design-text-token="label-sm">Hover (-2px lift + brand-lime)</span>
+            <span class="inline-flex items-center gap-gutter-sm px-gutter-xl py-3 rounded-full bg-brand-lime text-light-on-secondary-container font-label text-label-lg shadow-md -translate-y-0.5" data-design-text-token="label-lg">
+              <span>Get a Free Quote</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface-variant pt-2" data-design-text-token="label-sm">Pressed (98% scale)</span>
+            <span class="inline-flex items-center gap-gutter-sm px-gutter-xl py-3 rounded-full bg-brand-lime text-light-on-secondary-container font-label text-label-lg shadow-sm scale-[0.98] ring-2 ring-light-primary ring-offset-2" data-design-text-token="label-lg">
+              <span>Get a Free Quote</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Filter / Pathway Pill states -->
+        <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Pathway &amp; Filter Pills</span>
+          <div class="flex flex-col gap-gutter-sm items-start">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Default</span>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-2.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">handshake</span>
+              <span>Private Sale Vehicle</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface-variant pt-2" data-design-text-token="label-sm">Hover (lime-tint + lift)</span>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-2.5 rounded-full border border-light-primary bg-lime-tint text-light-on-surface font-label text-label-md shadow-sm -translate-y-0.5" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">handshake</span>
+              <span>Private Sale Vehicle</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface-variant pt-2" data-design-text-token="label-sm">Selected / Active</span>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-2.5 rounded-full border border-light-primary bg-light-primary text-light-on-primary font-label text-label-md shadow-sm" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">handshake</span>
+              <span>Private Sale Vehicle</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- How It Works Step states -->
+        <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">How It Works Step Cards</span>
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Default Step</span>
+            <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md">
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-light-surface-container-low font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Step 2</span>
+              <p class="font-headline text-headline-sm text-light-on-surface mt-1" data-design-text-token="headline-sm">Compare</p>
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface-variant pt-2" data-design-text-token="label-sm">Active Step</span>
+            <div class="rounded-lg bg-lime-tint border border-light-primary p-gutter-md shadow-sm">
+              <span class="inline-block px-2.5 py-0.5 rounded-full bg-light-primary font-label text-label-sm text-light-on-primary" data-design-text-token="label-sm">Step 1</span>
+              <p class="font-headline text-headline-sm text-light-on-surface mt-1" data-design-text-token="headline-sm">Enquire</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. HOME "WHAT TO KNOW BEFORE YOU APPLY" — ALL 4 GUIDE TAB PANELS -->
+    <section class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-lg shadow-sm">
+      <div class="flex flex-col gap-gutter-xs border-b border-light-outline-variant pb-gutter-md">
+        <span class="font-label text-label-sm text-light-primary uppercase tracking-wider" data-design-text-token="label-sm">Figma Component Variants • Home Guide Tabs</span>
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">All 4 Car Finance Essentials Tab Panels</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+        <article class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <span class="inline-flex self-start px-gutter-md py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">Tab 1: Documents Checklist</span>
+          <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Typical documents lenders ask for</h3>
+          <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Photo ID (Australian driver licence/passport), proof of income (payslips, tax returns, or BAS), living expenses overview, and optional vehicle details for pre-approval.</p>
+        </article>
+
+        <article class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <span class="inline-flex self-start px-gutter-md py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">Tab 2: Dealer vs Private Sale</span>
+          <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Buying from a yard vs a private seller</h3>
+          <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dealerships supply standard invoices and statutory warranties; private sales require PPSR checks, identity verification, and direct seller/financier settlement.</p>
+        </article>
+
+        <article class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <span class="inline-flex self-start px-gutter-md py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">Tab 3: Secured vs Unsecured</span>
+          <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">How vehicle security affects your loan</h3>
+          <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Secured loans use the vehicle as collateral (usually for newer/eligible cars); unsecured loans do not tie the vehicle to the loan and suit older or project vehicles.</p>
+        </article>
+
+        <article class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <span class="inline-flex self-start px-gutter-md py-1 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">Tab 4: WA Buyer Checks</span>
+          <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Key checks before paying a deposit in WA</h3>
+          <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Run a PPSR certificate for finance owing or write-off history, verify rego/VIN with WA DoT, and arrange an independent mechanical inspection.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. HEADER DROPDOWN, ACCORDION & CONTACT FORM STATES -->
+    <section class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-lg shadow-sm">
+      <div class="flex flex-col gap-gutter-xs border-b border-light-outline-variant pb-gutter-md">
+        <span class="font-label text-label-sm text-light-primary uppercase tracking-wider" data-design-text-token="label-sm">Figma Component Variants • Overlays, Accordions &amp; Forms</span>
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Dropdown Open, FAQ Accordion &amp; Form Error / Success States</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-start">
+        <!-- Open Services Dropdown -->
+        <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Header Services Dropdown (Open)</span>
+          <div class="w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant shadow-xl p-gutter-sm flex flex-col gap-gutter-xs">
+            <span class="px-gutter-md py-1.5 rounded bg-lime-tint text-body-md text-light-on-surface" data-design-text-token="body-md">New Car Loans (Hover)</span>
+            <span class="px-gutter-md py-1.5 rounded text-body-md text-light-on-surface" data-design-text-token="body-md">Used Car Loans</span>
+            <span class="px-gutter-md py-1.5 rounded text-body-md text-light-on-surface" data-design-text-token="body-md">Private Sale Loans</span>
+            <span class="px-gutter-md py-1.5 rounded text-body-md text-light-on-surface" data-design-text-token="body-md">Refinancing</span>
+            <span class="px-gutter-md py-1.5 rounded text-body-md text-light-on-surface" data-design-text-token="body-md">Bad Credit Car Loans</span>
+            <span class="px-gutter-md py-1.5 rounded text-body-md text-light-on-surface" data-design-text-token="body-md">Business Vehicle Finance</span>
+            <span class="px-gutter-md py-1.5 rounded text-body-md text-light-on-surface" data-design-text-token="body-md">Novated Leasing</span>
+            <span class="px-gutter-md py-1.5 rounded text-body-md text-light-on-surface" data-design-text-token="body-md">Caravan, Motorbike &amp; Leisure Loans</span>
+          </div>
+        </div>
+
+        <!-- Accordion Closed vs Open -->
+        <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">FAQ Accordion (Closed / Open)</span>
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-3 flex items-center justify-between">
+            <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Closed Question</span>
+            <span class="material-symbols-outlined text-light-primary" aria-hidden="true">expand_more</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-primary px-gutter-md py-3 flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Open Question</span>
+              <span class="material-symbols-outlined text-light-primary rotate-180" aria-hidden="true">expand_more</span>
+            </div>
+            <p class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Expanded answer content appears here smoothly when toggled.</p>
+          </div>
+        </div>
+
+        <!-- Contact Form Error & Success States -->
+        <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Form Validation &amp; Success</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Email (Error State)</span>
+            <div class="w-full rounded-md bg-light-surface-container-lowest border-2 border-light-primary px-gutter-md py-2 text-body-md text-light-on-surface" data-design-text-token="body-md">invalid-email</div>
+            <span class="text-body-sm text-light-primary" data-design-text-token="body-sm">Please enter a valid email address.</span>
+          </div>
+          <div class="rounded-md bg-mint-tint border border-light-outline-variant p-gutter-md flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJ0a4ZA40qKz5ASNvOwTa-fTLlSku9KzQh18rZQotudvthDh6dURqFpb55LV0H_uZga3DiLxam60kEiW8cP7dbzBlHcwvGxEgm2ErbMvFI_zf2VaMg6kfZtaprslFzFvnPgcSB3sQ70AxN4wmMVGrJE0NMyRKJikkYgE19aCubh627PCXeXc-KOKRiaDl59FnhtXRIiwQJARciIAuwXVzPOKYqNw9gOTTOhk6lWebU4Vb4cqf2zeTjhTo" alt="Quokka Car Loans mascot" class="w-12 h-12 object-contain shrink-0" data-stitch-original-src="c2fa8d2e5e6b2ec8===../uploads/quokka-car-loans-mascot-4-179a38.png">
+            <div class="flex flex-col">
+              <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Enquiry received!</span>
+              <span class="text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Success card state after submit.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+
+</body></html>

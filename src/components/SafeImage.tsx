@@ -43,7 +43,6 @@ export function SafeImage({
     <img
       src={src}
       alt={alt}
-      referrerPolicy="no-referrer"
       aria-hidden={ariaHidden || undefined}
       onError={() => setFailed(true)}
       className={className}

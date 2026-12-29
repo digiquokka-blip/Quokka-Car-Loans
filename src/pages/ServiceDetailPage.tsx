@@ -1,6 +1,10 @@
 import servicesData from '../data/services.json';
-import { ASSETS, RouteId, SERVICE_NAV_ITEMS, SITE } from '../data/site';
+import { ASSETS, AssetKey, RouteId, SERVICE_NAV_ITEMS, SITE } from '../data/site';
 import { SafeImage } from '../components/SafeImage';
+
+function resolveAsset(keyOrUrl: string): string {
+  return keyOrUrl in ASSETS ? ASSETS[keyOrUrl as AssetKey] : keyOrUrl;
+}
 
 export interface ServiceDetailRecord {
   slug: RouteId;
@@ -96,7 +100,7 @@ export function ServiceDetailPage({ slug, onNavigate }: ServiceDetailPageProps) 
           <div className="lg:col-span-5 flex justify-center">
             <div className="rounded-xl bg-lime-tint border border-light-outline-variant p-gutter-xl flex items-center justify-center w-full max-w-md">
               <SafeImage
-                src={service.heroMascot.url}
+                src={resolveAsset(service.heroMascot.url)}
                 alt={service.heroMascot.alt}
                 className="w-64 h-64 object-contain animate-mascot-float"
                 fallbackLabel={service.title}
@@ -126,7 +130,7 @@ export function ServiceDetailPage({ slug, onNavigate }: ServiceDetailPageProps) 
             {service.whatImage && (
               <div className="rounded-xl overflow-hidden border border-light-outline-variant mt-gutter-sm">
                 <SafeImage
-                  src={service.whatImage.url}
+                  src={resolveAsset(service.whatImage.url)}
                   alt={service.whatImage.alt}
                   className="w-full h-64 sm:h-72 object-cover"
                   fallbackLabel={service.title}
@@ -426,7 +430,7 @@ export function ServiceDetailPage({ slug, onNavigate }: ServiceDetailPageProps) 
             </div>
             <div className="lg:col-span-4 flex justify-center">
               <SafeImage
-                src={service.ctaMascot.url}
+                src={resolveAsset(service.ctaMascot.url)}
                 alt={service.ctaMascot.alt}
                 className="w-52 h-52 object-contain animate-mascot-float"
                 fallbackLabel="Quokka Car Loans"

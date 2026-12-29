@@ -1,3 +1,14 @@
+import logoUrl from '../assets/images/quokka-car-loans-logo.png';
+import qIconUrl from '../assets/images/q-icon-mark.png';
+import qGroupLogoUrl from '../assets/images/q-group-logo.png';
+import mascotKeysUrl from '../assets/images/mascot-keys.png';
+import mascotCarUrl from '../assets/images/mascot-car.png';
+import mascotDrivingUrl from '../assets/images/mascot-driving.png';
+import mascotClipboardUrl from '../assets/images/mascot-clipboard.png';
+import mascotMotorbikeUrl from '../assets/images/mascot-motorbike.png';
+import blogWaCarBuyingUrl from '../assets/images/blog-wa-car-buying.jpg';
+import waRoadTripCaravanUrl from '../assets/images/wa-road-trip-caravan.jpg';
+
 export type RouteId =
   | 'home'
   | 'about'
@@ -18,17 +29,19 @@ export type RouteId =
 export type LegalDocId = 'privacy' | 'credit-guide' | 'terms';
 
 export const ASSETS = {
-  logo: 'https://lh3.googleusercontent.com/aida/ALJJyrDcop-rBiGJ0h12lEoYHkk6WVnLEA6fapDuhEYjYXEcN02w7dfqWHBChQBl2tEnp4EXvTT4-9UykJZdlNWNuTW0O6_Q6nvLniOtkpjP6JAG2pxnPPXImM68ACuy3E_lzyiIkRiuanv3c-4NZMF_T3-o0H_2Aal7pvlw6f-YlY_QmiFedMw7jN3QDhqsglbEDtHeY6AU0xqQqDAax1pRhOSzTZIkgnH09a6l9h-gDkmu3RGzxm5D6qfhv2SP',
-  qIcon: 'https://lh3.googleusercontent.com/aida/ALJJyrA8EPPMKq7LFQ-TkE40QtY7-PTbPaXUZ5cugomL6G5H7C0ildnhUNiyc4BN-BfZ81U5Xq7y1H3bVQCnGkpfBwMyONm-sfe2abMFJXF7hlMhtkra7S3hn6S2686SKrVKwHQ5oUjY1WCaXpSWFoNpWLz_pXjuPhMkfzDT6pgrtayP9GB68JJWe3mgBS9a3r7SAZenK3EtFWPM2oCo1YF2hA4ulUXPYxrQYtOCKUfblw0E3aMD3lzbMLOPfxA',
-  qGroupLogo: 'https://lh3.googleusercontent.com/aida/ALJJyrDRtTlaCXykkckJfMWJo9NhgyrxkNlWNrHcLN5eQTmtuKW5EDyVKQjs4Ugm1ImjdPIDgAWeEsIuaNm-ArKLLDf8n1TO0Wq-aePqX6IluihMrMA-AHJ6ONK7r-nWf71SAQRDSqJaLJyCa08GqIfz8U723Q-Nh-Soygu2uxBJqR985VuDO2lXt-04TgZRnTm1JINhE7bH2md37_Qz41NpOUsonmJSaFtSb5K8l8_DvSTODUVjlSM310tnAXts',
-  mascotKeys: 'https://lh3.googleusercontent.com/aida/ALJJyrB0JBj2pjvMNeq4kBznXSB5PQ7qk_LPitArmYC9CDgwi8K82b7AH3mGRjvj7bcX8dUEAPE_RUPQ7j3XaVsArNvGv59nm06k6vzEAJ8xKk9plcsjWXmp9gjJW69XPiwIIiCc2_ZwbaAT5dyN5uFwsJWkcoHWOBZOhJoAt5q5nb421e9g2QQIAHp0-Eq97OYNONvNTW-22KNKj9Uz0uHhO2FF3xRnakehQHwvrAkz1mGUyKEWl8BBr9iFz3op',
-  mascotCar: 'https://lh3.googleusercontent.com/aida/ALJJyrAs5FhBye6GCslZSYaySp5Vqm7yNXEKo5VcwCRjZriG-NHSUFWGjlOru1kASl3ASJsHXAaINluM820FEKt_AK2jE0KYde0XVVXry5PzGNXlck4DsdqjmRxX1TIBjlvj1FR_U0nN2Xllk5Q6UfJfA_v7vey8wO4bepAlyUT4sw6hkSJVJ62xdA0y5YHUmcEDI6Up8VTl5D6zpKQBzQAk5-2xehbx0thWRhmDaPJeycSRxMP1rZh8wM9X_WnH',
-  mascotDriving: 'https://lh3.googleusercontent.com/aida/ALJJyrDms3iZuYQzPnYX6U9-VwgxtixmlwaogbdGrMCH9iOvZtqn3JLPob1r9n0sOSaWR0CAnzpFWCDJoChBzklcBAE8ldkkIcFwVabi-oFbn21n96WsirI8DQMzpXiWNS3_-D8H9-SagsQm0ZvFrCw9K9EjMnbsGXLRClDOWfnq7z6JbGCnRXiJNIPfV2wW3xQ8dY8EtwOHCOy46E7cqUQLil-XBRwEmRuL-t2ItLJj-XBQ14IiWB9-izGl-wKc',
-  mascotClipboard: 'https://lh3.googleusercontent.com/aida/ALJJyrCJ0a4ZA40qKz5ASNvOwTa-fTLlSku9KzQh18rZQotudvthDh6dURqFpb55LV0H_uZga3DiLxam60kEiW8cP7dbzBlHcwvGxEgm2ErbMvFI_zf2VaMg6kfZtaprslFzFvnPgcSB3sQ70AxN4wmMVGrJE0NMyRKJikkYgE19aCubh627PCXeXc-KOKRiaDl59FnhtXRIiwQJARciIAuwXVzPOKYqNw9gOTTOhk6lWebU4Vb4cqf2zeTjhTo',
-  mascotMotorbike: 'https://lh3.googleusercontent.com/aida/ALJJyrDNpW4Y1g-Xp9Y5ZE6o8n-fKp0nEQg1Nwbg0uPUOWg2pY_W7PIP1FnjSbSDu8zsgv6AhffKIPaHFWt_hMfsduTLjBXYquZsS0_qyJHUyMTtKZQVvD-5zkgFpibwrEOzSSP0t7lQxMeB6JzFn60ZoigO6mnT5ugPo-w9ULrcvgjJzo1rJmOFWGXph_MSEGiJFFG-4I5Qh7Qr6X5Nvy4-dPzPvrus31LOMkPqTliabuqfU0NEObpW_eBbTOJK',
-  blogWaCarBuying: 'https://lh3.googleusercontent.com/aida/ALJJyrBlx3s6HopW7TgjJ81_MfMkQ1lHL2V5FP7fpJpnEEzbzlKAI1xOY7cpA-BZl64gBVuZlx2sSUwnWdwuZVa8qPMWs1shoXR6SiRa2SQQD-432BPuxJUrPHPZw40EAg_Guhcj2yxy2YRRDeMYmhYA_G50JvVQ6lh9cI9oaZD_lwxIIL6H5LeKdYdWmb79mLHtxJzRZnZ4sgP088t_h6sLCQabaygS_fAtakgSAwfGoKDqNhkpLCNrcnuAHDgBSCk',
-  waRoadTripCaravan: 'https://lh3.googleusercontent.com/aida/ALJJyrBf94dMHEUaIdyHb_rIaZTH4n8yk17DRha5bwrM7KMxWzCm7RgFfEMMiiTLC50-uqsVM3-r26prLeV04-oopVuNBBD9oAsV96TMBVNztXDFz5Uii9s0UvPQ4zsVIQxZUvy5Q80l95iUQqHdm2ypmg7c7lVjxxyvbPjhxmP3PF-aOPU93l-LJTdV1friYUjAM7smwfsIzvUYSPynnX_cQwV49iH9C0v4WSF7jNmkAxHkrfvNHBzWOrFqTXGjq4OFHA',
+  logo: logoUrl,
+  qIcon: qIconUrl,
+  qGroupLogo: qGroupLogoUrl,
+  mascotKeys: mascotKeysUrl,
+  mascotCar: mascotCarUrl,
+  mascotDriving: mascotDrivingUrl,
+  mascotClipboard: mascotClipboardUrl,
+  mascotMotorbike: mascotMotorbikeUrl,
+  blogWaCarBuying: blogWaCarBuyingUrl,
+  waRoadTripCaravan: waRoadTripCaravanUrl,
 } as const;
+
+export type AssetKey = keyof typeof ASSETS;
 
 export const SITE = {
   brand: 'Quokka Car Loans',
